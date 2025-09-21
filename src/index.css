@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 24% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 20% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 20% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 180 100% 50%;
+    --primary-foreground: 220 24% 8%;
+
+    --secondary: 220 16% 16%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 16% 16%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 140 60% 55%;
+    --accent-foreground: 220 24% 8%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 16% 20%;
+    --input: 220 16% 16%;
+    --ring: 180 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Electric theme colors */
+    --electric: 180 100% 50%;
+    --electric-glow: 180 100% 60%;
+    --success: 140 60% 55%;
+    --warning: 45 100% 60%;
+    
+    /* Gradients */
+    --gradient-electric: linear-gradient(135deg, hsl(var(--electric)), hsl(var(--success)));
+    --gradient-glow: linear-gradient(135deg, hsl(var(--electric) / 0.2), hsl(var(--success) / 0.2));
+    
+    /* Shadows */
+    --shadow-electric: 0 10px 30px -10px hsl(var(--electric) / 0.3);
+    --shadow-glow: 0 0 40px hsl(var(--electric-glow) / 0.4);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .light {
+    --background: 210 40% 98%;
+    --foreground: 220 24% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 24% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 24% 8%;
+
+    --primary: 180 100% 40%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 92%;
+    --secondary-foreground: 220 24% 8%;
+
+    --muted: 210 40% 92%;
+    --muted-foreground: 215 16% 46%;
+
+    --accent: 140 60% 45%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214 31% 91%;
+    --input: 214 31% 91%;
+    --ring: 180 100% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
